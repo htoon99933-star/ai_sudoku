@@ -10,10 +10,15 @@ An interactive **Sudoku Solver** desktop application in **Python** powered by a 
 
 ## 📁 Project Structure
 ```text
-ai-sudoku-solver/
+ai_sudoku/
 ├── README.md
 ├── requirements.txt
 ├── docs/
-│   └── AI_Sudoku_Solver_Presentation.pdf
+│   ├── GAMEPLAY_AND_SOLVING.md
+│   ├── RESULTS_EVALUATION.md
+│   └── screenshots/
+│       ├── 01_initial_board.png
+│       ├── 02_solving_and_solved.png
+│       └── 03_results_evaluation.png
 └── src/
     └── sudoku_solver.py
