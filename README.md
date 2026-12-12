@@ -12,13 +12,15 @@ An interactive **Sudoku Solver** desktop application in **Python** powered by a 
 ```text
 ai_sudoku/
 ├── README.md
-├── requirements.txt
 ├── docs/
 │   ├── GAMEPLAY_AND_SOLVING.md
 │   ├── RESULTS_EVALUATION.md
+│   ├── WORKFLOW.md
 │   └── screenshots/
-│       ├── 01_initial_board.png
-│       ├── 02_solving_and_solved.png
-│       └── 03_results_evaluation.png
+│       ├── 01_initial_board.png.png
+│       ├── 02_solving_and_solved.png.png
+│       ├── 03_results_evaluation.png.png
+│       ├── 04_workflow_part1_input.png.png
+│       └── 05_workflow_part2_solving.png.png
 └── src/
     └── sudoku_solver.py
