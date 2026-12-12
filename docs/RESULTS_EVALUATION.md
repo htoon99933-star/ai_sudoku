@@ -6,7 +6,7 @@ This document presents the evaluation slide, charts, and performance summary for
 
 ## Evaluation Overview & Visual Results
 
-![Results and Evaluation](screenshots/03_results_evaluation.png)
+![Results and Evaluation](screenshots/03_results_evaluation.png.png)
 
 ---
 
